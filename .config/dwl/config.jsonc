@@ -1,0 +1,35 @@
+[
+  {
+    "name": "dwl-bar",
+    "output": "eDP-1",
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    "spacing": 0,
+
+	"modules-left": [
+		"dwl/tags"
+    ],
+	"modules-center": [
+		"dwl/window"
+	],
+    "modules-right": [
+		"clock"
+    ],
+
+	"dwl/tags": {
+		"num-tags": 9
+		// "hide-vacant": true
+	},
+
+	"dwl/window": {
+		"max-length": 25,
+		"icon": true
+	},
+
+    "clock": {
+      "format": " {:%B %d %H:%M} ",
+      "tooltip": false
+    }
+  }
+]
