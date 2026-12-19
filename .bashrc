@@ -25,3 +25,6 @@ fi
 
 PS1='[\u@\h \W]\$ '
 
+fortune -s
+echo
+
